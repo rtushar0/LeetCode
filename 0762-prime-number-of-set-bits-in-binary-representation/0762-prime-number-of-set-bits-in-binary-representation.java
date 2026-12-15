@@ -9,7 +9,6 @@ class Solution {
                     co++;
                 n =n>>1;
             }
-            System.out.println(co);
             int count =0;
             for (int j = 1; j < co; j++) {
                 if(co%j ==0)
