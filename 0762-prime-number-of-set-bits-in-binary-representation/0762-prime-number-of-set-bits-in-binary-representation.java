@@ -9,8 +9,9 @@ class Solution {
                     co++;
                 n =n>>1;
             }
-             if(co==2 ||co==3 ||co==5 ||co==7 ||co==11 ||co==13 ||co==17 ||co==19 ||co==23 ||co==29 ||co==31)
-                c++;
+            switch (co) {
+            case 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31 -> c++;
+}
         }
         return c;
     }
