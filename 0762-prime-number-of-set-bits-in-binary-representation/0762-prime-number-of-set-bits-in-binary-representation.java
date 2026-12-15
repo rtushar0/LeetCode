@@ -9,12 +9,7 @@ class Solution {
                     co++;
                 n =n>>1;
             }
-            int count =0;
-            for (int j = 1; j < co; j++) {
-                if(co%j ==0)
-                    count ++;
-            }
-            if(count ==1)
+             if(co==2 ||co==3 ||co==5 ||co==7 ||co==11 ||co==13 ||co==17 ||co==19 ||co==23 ||co==29 ||co==31)
                 c++;
         }
         return c;
