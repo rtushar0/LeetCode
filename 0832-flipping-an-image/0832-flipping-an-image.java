@@ -4,9 +4,10 @@ class Solution {
         for (int i = 0; i < l ; i++) {
 
             for (int j = 0; j < l/2; j++) {
-                int t = image[i][j];
-                image[i][j] = image[i][l-j-1];
-                image[i][l-j-1] =t;
+                if(image[i][j] !=image[i][l-j-1] ) {
+                    image[i][j] = image[i][j]^1;
+                     image[i][l - j - 1] = image[i][l - j - 1]^1;
+                }
             }
             for (int j = 0; j < l; j++) {
                 image[i][j] = image[i][j]^1;
