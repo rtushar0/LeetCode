@@ -15,9 +15,14 @@
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/rtushar0/LeetCode/tree/master/0050-powx-n) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/rtushar0/LeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 ## Primality Test
 |  |
 | ------- |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/rtushar0/LeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/rtushar0/LeetCode/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
