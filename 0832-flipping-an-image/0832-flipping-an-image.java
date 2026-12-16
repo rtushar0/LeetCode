@@ -1,7 +1,6 @@
 class Solution {
     public int[][] flipAndInvertImage(int[][] image) {
         int l = image.length;
-        System.out.println(l);
         for (int i = 0; i < l ; i++) {
 
             for (int j = 0; j < l/2; j++) {
