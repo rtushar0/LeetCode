@@ -3,14 +3,11 @@ class Solution {
         int l = image.length;
         for (int i = 0; i < l ; i++) {
 
-            for (int j = 0; j < l/2; j++) {
-                if(image[i][j] !=image[i][l-j-1] ) {
+           for (int j = 0; j < (l+1)/2; j++) {
+                if(image[i][j] ==image[i][l-j-1] ) {
                     image[i][j] = image[i][j]^1;
-                     image[i][l - j - 1] = image[i][l - j - 1]^1;
+                     image[i][l - j - 1] = image[i][j];
                 }
-            }
-            for (int j = 0; j < l; j++) {
-                image[i][j] = image[i][j]^1;
             }
         }
 
