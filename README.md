@@ -6,6 +6,7 @@
 | ------- |
 | [0136-single-number](https://github.com/rtushar0/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/rtushar0/LeetCode/tree/master/0137-single-number-ii) |
+| [0832-flipping-an-image](https://github.com/rtushar0/LeetCode/tree/master/0832-flipping-an-image) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -13,6 +14,7 @@
 | [0137-single-number-ii](https://github.com/rtushar0/LeetCode/tree/master/0137-single-number-ii) |
 | [0231-power-of-two](https://github.com/rtushar0/LeetCode/tree/master/0231-power-of-two) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/rtushar0/LeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+| [0832-flipping-an-image](https://github.com/rtushar0/LeetCode/tree/master/0832-flipping-an-image) |
 ## Math
 |  |
 | ------- |
@@ -28,4 +30,16 @@
 | ------- |
 | [0050-powx-n](https://github.com/rtushar0/LeetCode/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/rtushar0/LeetCode/tree/master/0231-power-of-two) |
+## Two Pointers
+|  |
+| ------- |
+| [0832-flipping-an-image](https://github.com/rtushar0/LeetCode/tree/master/0832-flipping-an-image) |
+## Matrix
+|  |
+| ------- |
+| [0832-flipping-an-image](https://github.com/rtushar0/LeetCode/tree/master/0832-flipping-an-image) |
+## Simulation
+|  |
+| ------- |
+| [0832-flipping-an-image](https://github.com/rtushar0/LeetCode/tree/master/0832-flipping-an-image) |
 <!---LeetCode Topics End-->
