@@ -19,6 +19,7 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/rtushar0/LeetCode/tree/master/0050-powx-n) |
+| [0069-sqrtx](https://github.com/rtushar0/LeetCode/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/rtushar0/LeetCode/tree/master/0231-power-of-two) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/rtushar0/LeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 ## Primality Test
@@ -42,4 +43,12 @@
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/rtushar0/LeetCode/tree/master/0832-flipping-an-image) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/rtushar0/LeetCode/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/rtushar0/LeetCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
