@@ -6,6 +6,7 @@
 | ------- |
 | [0136-single-number](https://github.com/rtushar0/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/rtushar0/LeetCode/tree/master/0137-single-number-ii) |
+| [0204-count-primes](https://github.com/rtushar0/LeetCode/tree/master/0204-count-primes) |
 | [0832-flipping-an-image](https://github.com/rtushar0/LeetCode/tree/master/0832-flipping-an-image) |
 ## Bit Manipulation
 |  |
@@ -20,11 +21,13 @@
 | ------- |
 | [0050-powx-n](https://github.com/rtushar0/LeetCode/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/rtushar0/LeetCode/tree/master/0069-sqrtx) |
+| [0204-count-primes](https://github.com/rtushar0/LeetCode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/rtushar0/LeetCode/tree/master/0231-power-of-two) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/rtushar0/LeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 ## Primality Test
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/rtushar0/LeetCode/tree/master/0204-count-primes) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/rtushar0/LeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 ## Recursion
 |  |
@@ -51,4 +54,20 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/rtushar0/LeetCode/tree/master/0069-sqrtx) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/rtushar0/LeetCode/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/rtushar0/LeetCode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/rtushar0/LeetCode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/rtushar0/LeetCode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
