@@ -23,6 +23,7 @@
 | [0069-sqrtx](https://github.com/rtushar0/LeetCode/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/rtushar0/LeetCode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/rtushar0/LeetCode/tree/master/0231-power-of-two) |
+| [0509-fibonacci-number](https://github.com/rtushar0/LeetCode/tree/master/0509-fibonacci-number) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/rtushar0/LeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 ## Primality Test
 |  |
@@ -34,6 +35,7 @@
 | ------- |
 | [0050-powx-n](https://github.com/rtushar0/LeetCode/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/rtushar0/LeetCode/tree/master/0231-power-of-two) |
+| [0509-fibonacci-number](https://github.com/rtushar0/LeetCode/tree/master/0509-fibonacci-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -70,4 +72,12 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/rtushar0/LeetCode/tree/master/0204-count-primes) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/rtushar0/LeetCode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/rtushar0/LeetCode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
