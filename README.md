@@ -8,6 +8,7 @@
 | [0137-single-number-ii](https://github.com/rtushar0/LeetCode/tree/master/0137-single-number-ii) |
 | [0204-count-primes](https://github.com/rtushar0/LeetCode/tree/master/0204-count-primes) |
 | [0832-flipping-an-image](https://github.com/rtushar0/LeetCode/tree/master/0832-flipping-an-image) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/rtushar0/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -52,6 +53,7 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/rtushar0/LeetCode/tree/master/0069-sqrtx) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/rtushar0/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Newton's Method
 |  |
 | ------- |
@@ -80,4 +82,8 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/rtushar0/LeetCode/tree/master/0509-fibonacci-number) |
+## Sorting
+|  |
+| ------- |
+| [2089-find-target-indices-after-sorting-array](https://github.com/rtushar0/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 <!---LeetCode Topics End-->
